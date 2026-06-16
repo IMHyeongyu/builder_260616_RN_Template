@@ -1,0 +1,4 @@
+framework module MatrixMobileCore {
+  header "MatrixMobileCore-Swift.h"
+  requires objc
+}

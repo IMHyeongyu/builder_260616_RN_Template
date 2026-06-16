@@ -1,0 +1,4 @@
+framework module MatrixMobileScreen {
+  header "MatrixMobileScreen-Swift.h"
+  requires objc
+}

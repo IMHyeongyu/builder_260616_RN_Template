@@ -1,0 +1,4 @@
+framework module MatrixMobileSignPad {
+  header "MatrixMobileSignPad-Swift.h"
+  requires objc
+}

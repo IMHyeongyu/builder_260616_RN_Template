@@ -1,0 +1,4 @@
+framework module MatrixMobileTextScanner {
+  header "MatrixMobileTextScanner-Swift.h"
+  requires objc
+}

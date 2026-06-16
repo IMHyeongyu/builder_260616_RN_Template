@@ -1,0 +1,4 @@
+framework module MatrixMobileLogger {
+  header "MatrixMobileLogger-Swift.h"
+  requires objc
+}

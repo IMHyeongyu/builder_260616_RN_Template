@@ -1,0 +1,467 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1922E1A7F3605294FE768E68 /* GeneratedConfigKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83EDBF6A136FE3600058DA0D /* GeneratedConfigKey.swift */; };
+		1B3D7325C9F5E5C92A243040 /* matrix-mobile-core.js in Resources */ = {isa = PBXBuildFile; fileRef = 880A00ADC91E30E98FB77094 /* matrix-mobile-core.js */; };
+		4D6E50A4353AB20B8250CF8A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0751D492D55D915D4088D71 /* AppDelegate.swift */; };
+		5DB7F56627474EDA0E74EF29 /* main.jsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 304404A6CDFE34A6D91628B7 /* main.jsbundle */; };
+		5E33BE29DE685972AD51E2DA /* MatrixMobileConfig.enc in Resources */ = {isa = PBXBuildFile; fileRef = F63772EABCDC824960F4EC8C /* MatrixMobileConfig.enc */; };
+		94CDB044D647829B8AE072D7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2E4E1E0B8846840B750CCC6B /* PrivacyInfo.xcprivacy */; };
+		99D6CE56BFB5D5ABDBB32A0B /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 89D0FDB8A659BBF73BEFA369 /* Images.xcassets */; };
+		AA3A0C8BD857F985BB15F74D /* MatrixMobileConfig-product.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 4A2A7E41ED99685482D5645B /* MatrixMobileConfig-product.yaml */; };
+		AB1659ABA42F10D902CE7D48 /* matrix-mobile.js in Resources */ = {isa = PBXBuildFile; fileRef = 90B153DABE6F90E9BB4B0DC4 /* matrix-mobile.js */; };
+		AB9CDD9849A68DA420526DA9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DE59F439DA014132D4714523 /* Localizable.xcstrings */; };
+		BB4280EC7C102F2BBF426EA5 /* MatrixMobileConfig.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 4615AE82865264913ADD145A /* MatrixMobileConfig.yaml */; };
+		C064E81C139AD818BF5B2D86 /* MatrixMobileConfig-simple.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 82214E87F6842AC51A619D0D /* MatrixMobileConfig-simple.yaml */; };
+		D4BA5786F558F631D1DA2C55 /* MatrixMobileConfig-offline.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 37809F204927E31FB740B446 /* MatrixMobileConfig-offline.yaml */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		232B52C798E55E02ED86AE58 /* MatrixRNTemplate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MatrixRNTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E4E1E0B8846840B750CCC6B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; name = PrivacyInfo.xcprivacy; path = ../PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		304404A6CDFE34A6D91628B7 /* main.jsbundle */ = {isa = PBXFileReference; path = main.jsbundle; sourceTree = "<group>"; };
+		37809F204927E31FB740B446 /* MatrixMobileConfig-offline.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = "MatrixMobileConfig-offline.yaml"; sourceTree = "<group>"; };
+		4615AE82865264913ADD145A /* MatrixMobileConfig.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = MatrixMobileConfig.yaml; sourceTree = "<group>"; };
+		4A2A7E41ED99685482D5645B /* MatrixMobileConfig-product.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = "MatrixMobileConfig-product.yaml"; sourceTree = "<group>"; };
+		6C05727C6D74EDC6130C4A6B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		82214E87F6842AC51A619D0D /* MatrixMobileConfig-simple.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = "MatrixMobileConfig-simple.yaml"; sourceTree = "<group>"; };
+		83EDBF6A136FE3600058DA0D /* GeneratedConfigKey.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; includeInIndex = 0; path = GeneratedConfigKey.swift; sourceTree = "<group>"; };
+		880A00ADC91E30E98FB77094 /* matrix-mobile-core.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "matrix-mobile-core.js"; sourceTree = "<group>"; };
+		89D0FDB8A659BBF73BEFA369 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		90B153DABE6F90E9BB4B0DC4 /* matrix-mobile.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "matrix-mobile.js"; sourceTree = "<group>"; };
+		9D923BA9A74311F4078527F9 /* matrix_profile_defaults_release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = matrix_profile_defaults_release.xcconfig; sourceTree = "<group>"; };
+		B0751D492D55D915D4088D71 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BA6BD9936B904D60E8E9B6A1 /* matrix_profile_defaults_debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = matrix_profile_defaults_debug.xcconfig; sourceTree = "<group>"; };
+		DE59F439DA014132D4714523 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F63772EABCDC824960F4EC8C /* MatrixMobileConfig.enc */ = {isa = PBXFileReference; explicitFileType = file; includeInIndex = 0; path = MatrixMobileConfig.enc; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3640C2C83CDC6F1C3C9B3A20 /* matrix_rn_template */ = {
+			isa = PBXGroup;
+			children = (
+				6D0E68585205757B664B58DE /* assets */,
+			);
+			name = matrix_rn_template;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		4BD6E8092C7ED59A527714B3 /* MatrixRNTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				B0751D492D55D915D4088D71 /* AppDelegate.swift */,
+				83EDBF6A136FE3600058DA0D /* GeneratedConfigKey.swift */,
+				89D0FDB8A659BBF73BEFA369 /* Images.xcassets */,
+				6C05727C6D74EDC6130C4A6B /* Info.plist */,
+				DE59F439DA014132D4714523 /* Localizable.xcstrings */,
+				F63772EABCDC824960F4EC8C /* MatrixMobileConfig.enc */,
+				2E4E1E0B8846840B750CCC6B /* PrivacyInfo.xcprivacy */,
+			);
+			path = MatrixRNTemplate;
+			sourceTree = "<group>";
+		};
+		6D0E68585205757B664B58DE /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				DBCEA9C5050E86AE3EE50C5E /* config */,
+				786F5C392E30D833DAC2CE9A /* www */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+		786F5C392E30D833DAC2CE9A /* www */ = {
+			isa = PBXGroup;
+			children = (
+				880A00ADC91E30E98FB77094 /* matrix-mobile-core.js */,
+				90B153DABE6F90E9BB4B0DC4 /* matrix-mobile.js */,
+			);
+			path = www;
+			sourceTree = "<group>";
+		};
+		ADD1D41214AF1D6483DFE2E8 = {
+			isa = PBXGroup;
+			children = (
+				304404A6CDFE34A6D91628B7 /* main.jsbundle */,
+				C875F16572C1CA9BD5DC0EDC /* Configs */,
+				3640C2C83CDC6F1C3C9B3A20 /* matrix_rn_template */,
+				4BD6E8092C7ED59A527714B3 /* MatrixRNTemplate */,
+				FB4A9DA8BEB5E2FD4C971CA5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C875F16572C1CA9BD5DC0EDC /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				BA6BD9936B904D60E8E9B6A1 /* matrix_profile_defaults_debug.xcconfig */,
+				9D923BA9A74311F4078527F9 /* matrix_profile_defaults_release.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		DBCEA9C5050E86AE3EE50C5E /* config */ = {
+			isa = PBXGroup;
+			children = (
+				37809F204927E31FB740B446 /* MatrixMobileConfig-offline.yaml */,
+				4A2A7E41ED99685482D5645B /* MatrixMobileConfig-product.yaml */,
+				82214E87F6842AC51A619D0D /* MatrixMobileConfig-simple.yaml */,
+				4615AE82865264913ADD145A /* MatrixMobileConfig.yaml */,
+			);
+			name = config;
+			path = config;
+			sourceTree = "<group>";
+		};
+		FB4A9DA8BEB5E2FD4C971CA5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				232B52C798E55E02ED86AE58 /* MatrixRNTemplate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F35AE3A804E77B519921EC33 /* MatrixRNTemplate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6B25584297F0A2D5B6CBBAE0 /* Build configuration list for PBXNativeTarget "MatrixRNTemplate" */;
+			buildPhases = (
+				F1DD4425BEE42BC0EDB97E71 /* Create JS Bundle Placeholder */,
+				64107A445B3690DE3B206282 /* Generate Encrypted Config */,
+				BDF15C7CE1B7E708D2F5E55D /* Sources */,
+				574BCF312B40A0D6CE17ACE5 /* Bundle React Native code and images */,
+				7AC475B8017AF21F1DE7AEB2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MatrixRNTemplate;
+			packageProductDependencies = (
+			);
+			productName = MatrixRNTemplate;
+			productReference = 232B52C798E55E02ED86AE58 /* MatrixRNTemplate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DD55EAF6956B599343D3E250 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F35AE3A804E77B519921EC33 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 736A555BBDC3539C0583E085 /* Build configuration list for PBXProject "MatrixRNTemplate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ADD1D41214AF1D6483DFE2E8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FB4A9DA8BEB5E2FD4C971CA5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F35AE3A804E77B519921EC33 /* MatrixRNTemplate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7AC475B8017AF21F1DE7AEB2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99D6CE56BFB5D5ABDBB32A0B /* Images.xcassets in Resources */,
+				AB9CDD9849A68DA420526DA9 /* Localizable.xcstrings in Resources */,
+				D4BA5786F558F631D1DA2C55 /* MatrixMobileConfig-offline.yaml in Resources */,
+				AA3A0C8BD857F985BB15F74D /* MatrixMobileConfig-product.yaml in Resources */,
+				C064E81C139AD818BF5B2D86 /* MatrixMobileConfig-simple.yaml in Resources */,
+				5E33BE29DE685972AD51E2DA /* MatrixMobileConfig.enc in Resources */,
+				BB4280EC7C102F2BBF426EA5 /* MatrixMobileConfig.yaml in Resources */,
+				94CDB044D647829B8AE072D7 /* PrivacyInfo.xcprivacy in Resources */,
+				5DB7F56627474EDA0E74EF29 /* main.jsbundle in Resources */,
+				1B3D7325C9F5E5C92A243040 /* matrix-mobile-core.js in Resources */,
+				AB1659ABA42F10D902CE7D48 /* matrix-mobile.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		574BCF312B40A0D6CE17ACE5 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nif [ -f \"$PODS_ROOT/../../node_modules/react-native/scripts/react-native-xcode.sh\" ]; then\n  WITH_ENVIRONMENT=\"$PODS_ROOT/../../node_modules/react-native/scripts/xcode/with-environment.sh\"\n  REACT_NATIVE_XCODE=\"$PODS_ROOT/../../node_modules/react-native/scripts/react-native-xcode.sh\"\n  /bin/sh -c \"$WITH_ENVIRONMENT \\\"$REACT_NATIVE_XCODE\\\"\"\nelse\n  echo \"warning: react-native-xcode.sh not found. Run 'npm install' and 'pod install' first.\"\nfi\n";
+		};
+		64107A445B3690DE3B206282 /* Generate Encrypted Config */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Generate Encrypted Config";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"${SRCROOT}/MatrixRNTemplate/MatrixMobileConfig.json",
+				"${SRCROOT}/MatrixRNTemplate/MatrixMobileConfig.enc",
+				"${SRCROOT}/MatrixRNTemplate/GeneratedConfigKey.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n# RN 템플릿 자체 ios/scripts/ 사본 사용 (완전 독립 — matrix_ios_template 참조 없음)\nSCRIPT=\"${SRCROOT}/scripts/generate_config.sh\"\nif [ ! -f \"$SCRIPT\" ]; then\n    echo \"error: generate_config.sh not found at $SCRIPT\" >&2\n    exit 1\nfi\nCONFIG_DIR=\"${SRCROOT}/../assets/config\"\nOUTPUT_PATH=\"${SRCROOT}/MatrixRNTemplate/MatrixMobileConfig.json\"\nENC_PATH=\"${SRCROOT}/MatrixRNTemplate/MatrixMobileConfig.enc\"\nKEY_PATH=\"${SRCROOT}/MatrixRNTemplate/GeneratedConfigKey.swift\"\nif [ ! -d \"$CONFIG_DIR\" ]; then\n    echo \"error: config dir not found at $CONFIG_DIR\" >&2\n    exit 1\nfi\n\"$SCRIPT\" \"$CONFIG_DIR\" \"$OUTPUT_PATH\"\n# 산출물 실제 생성 검증 (script가 0 리턴해도 파일 미생성/빈 파일이면 빌드 실패)\nif [ ! -s \"$ENC_PATH\" ]; then\n    echo \"error: $ENC_PATH was not created or is empty after generate_config.sh\" >&2\n    exit 1\nfi\nif [ ! -s \"$KEY_PATH\" ]; then\n    echo \"error: $KEY_PATH was not created or is empty after generate_config.sh\" >&2\n    exit 1\nfi\n# placeholder stub 잔존 검사 (실제 키는 항상 'p1'을 포함)\nif ! grep -q \"private static let p1\" \"$KEY_PATH\"; then\n    echo \"error: $KEY_PATH appears to be a placeholder stub (missing real keys)\" >&2\n    exit 1\nfi\n";
+		};
+		F1DD4425BEE42BC0EDB97E71 /* Create JS Bundle Placeholder */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Create JS Bundle Placeholder";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ \"$CONFIGURATION\" = \"Debug\" ] && [ ! -f \"$SRCROOT/main.jsbundle\" ]; then\n  echo \"// placeholder for Metro bundler\" > \"$SRCROOT/main.jsbundle\"\n  echo \"[RN Build] Created empty main.jsbundle placeholder (Debug)\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BDF15C7CE1B7E708D2F5E55D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D6E50A4353AB20B8250CF8A /* AppDelegate.swift in Sources */,
+				1922E1A7F3605294FE768E68 /* GeneratedConfigKey.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4C1FE2D3A4922333753F7328 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = MatrixRNTemplate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC -lc++";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		826AC05B1479264C285AF711 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = MatrixRNTemplate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = "$(inherited) -ObjC -lc++";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		85056036AA683E5E7A417E33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9D923BA9A74311F4078527F9 /* matrix_profile_defaults_release.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DA2392CA55A2F8B49C32400B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BA6BD9936B904D60E8E9B6A1 /* matrix_profile_defaults_debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6B25584297F0A2D5B6CBBAE0 /* Build configuration list for PBXNativeTarget "MatrixRNTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				826AC05B1479264C285AF711 /* Debug */,
+				4C1FE2D3A4922333753F7328 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		736A555BBDC3539C0583E085 /* Build configuration list for PBXProject "MatrixRNTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA2392CA55A2F8B49C32400B /* Debug */,
+				85056036AA683E5E7A417E33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DD55EAF6956B599343D3E250 /* Project object */;
+}

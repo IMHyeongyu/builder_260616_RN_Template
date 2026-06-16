@@ -1,0 +1,4 @@
+framework module MatrixMobilePrompter {
+  header "MatrixMobilePrompter-Swift.h"
+  requires objc
+}

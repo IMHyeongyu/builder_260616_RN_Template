@@ -1,0 +1,67 @@
+# =============================================================================
+# Product Profile (프로덕션 배포용 — 보안 강화)
+# =============================================================================
+# 프로덕션 배포 환경을 위한 보안 강화 설정입니다.
+# 모든 디버깅/인스펙터 접근을 차단하고, 로그 출력을 최소화합니다.
+#
+# [보안 강화 항목]
+#  - isLoggable: false       → 민감 정보가 로그로 노출되지 않음
+#  - isInspectable: false    → DevTools/Web Inspector 접근 차단
+#  - useDebugTools: false    → 디버깅 툴 비활성 (Release 빌드 기본)
+#
+# [사용 시나리오]
+#  - 앱스토어/플레이스토어 배포 빌드
+#  - 외부 사용자 공개 빌드
+#
+# [사용법]
+#  - 메인 MatrixMobileConfig.yaml 의 active 를 product 로 변경하세요.
+#  - 또는 CLI: matrix config switch product
+# =============================================================================
+
+# ---------- 앱 기본 정보 ----------
+applicationId: matrix.mobile.template
+appName: Matrix Mobile
+appVersion: 1.0.0
+appVersionCode: 1
+minSdkVersion: 24
+minDeploymentTarget: 15.1
+
+# ---------- 런타임 모드 ----------
+useServerSelectScreen: true                     # 운영: 사용자 서버 선택 허용
+useFlutter: false
+useLocalLicenseVerification: false              # 운영: 서버 라이선스 검증 (보안 강화)
+
+# 프로덕션 배포 시 false 필수 — 활성 시 민감 정보가 로그로 노출됨
+# 적용 범위:
+#   - Flutter (useFlutter=true): native-core WLog gate 와 연동되어 즉시 적용됨
+#   - iOS Native: 적용 (matrix-mobile-core 의 로그 게이트 사용)
+#   - Android Native / RN Android: WLog 게이트 wiring follow-up 예정 (별도 PR — native-core 영향)
+isLoggable: false
+
+# ---------- 운영 웹뷰 ----------
+webViews:
+  - tag: main
+    name: MRE
+    server:
+      name: MRE
+      appId: matrix.mobile.mre
+      url: https://matrixmobile.inswave.kr        # 운영 서버 (HTTPS 필수)
+      localWebServerPort: 24680                   # iOS 로컬 웹서버 포트 (iOS 전용)
+    options:
+      # 프로덕션 배포 시 반드시 false — 활성 시 Safari Web Inspector / Chrome DevTools 통해 DOM·JS 브릿지 접근 경로 노출
+      isInspectable: false
+      useDebugTools: false                        # 디버깅 툴 비활성 (Release 빌드 기본)
+      isWebsquare: true
+
+  - tag: test
+    name: MRE (Test)
+    server:
+      name: MRE (Test)
+      appId: matrix.mobile.mre
+      url: https://matrixmobile.inswave.kr
+      localWebServerPort: 24681
+    options:
+      # 프로덕션 배포 시 반드시 false
+      isInspectable: false
+      useDebugTools: false                       # DebugTools FAB 노출. debug 빌드 + true 동시 만족 시 활성 — release 는 항상 비활성
+      isWebsquare: true

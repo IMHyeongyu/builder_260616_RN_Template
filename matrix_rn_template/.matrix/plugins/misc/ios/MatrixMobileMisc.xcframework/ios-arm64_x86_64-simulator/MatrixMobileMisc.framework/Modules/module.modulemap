@@ -1,0 +1,4 @@
+framework module MatrixMobileMisc {
+  header "MatrixMobileMisc-Swift.h"
+  requires objc
+}

@@ -1,0 +1,4 @@
+framework module MatrixMobileSpeech {
+  header "MatrixMobileSpeech-Swift.h"
+  requires objc
+}

@@ -1,0 +1,4 @@
+framework module MatrixMobileWebSquare {
+  header "MatrixMobileWebSquare-Swift.h"
+  requires objc
+}

@@ -1,0 +1,4 @@
+framework module RNCryptorKit {
+  header "RNCryptorKit-Swift.h"
+  requires objc
+}

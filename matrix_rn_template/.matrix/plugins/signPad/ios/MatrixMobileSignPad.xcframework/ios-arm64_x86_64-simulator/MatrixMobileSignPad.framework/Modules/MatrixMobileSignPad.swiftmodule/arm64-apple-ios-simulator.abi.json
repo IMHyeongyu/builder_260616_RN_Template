@@ -1,0 +1,1840 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MatrixMobileSignPad",
+    "printedName": "MatrixMobileSignPad",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AlertView",
+        "printedName": "AlertView",
+        "declKind": "Class",
+        "usr": "c:@M@MatrixMobileSignPad@objc(cs)AlertView",
+        "mangledName": "$s19MatrixMobileSignPad9AlertViewC",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIView",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Photos",
+        "printedName": "Photos",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MatrixMobileSignPadView",
+        "printedName": "MatrixMobileSignPadView",
+        "declKind": "Class",
+        "usr": "c:@M@MatrixMobileSignPad@objc(cs)MatrixMobileSignPadView",
+        "mangledName": "$s19MatrixMobileSignPad0abcD4ViewC",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIView",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "PencilKit",
+        "printedName": "PencilKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "PencilKit",
+        "printedName": "PencilKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileSignPad"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 213,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 249,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "FloatLiteral",
+      "offset": 282,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "FloatLiteral",
+      "offset": 314,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 358,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "FloatLiteral",
+      "offset": 858,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 979,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1073,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1720,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1779,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2045,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2084,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/CanvasView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2128,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 235,
+      "length": 34,
+      "value": "\"matrix.mobile.MatrixMobilePlugin\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 326,
+      "length": 28,
+      "value": "\"matrix.mobile.MatrixMobile\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4251,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4288,
+      "length": 3,
+      "value": "101"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4344,
+      "length": 3,
+      "value": "102"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4399,
+      "length": 44,
+      "value": "\"홈 버튼에 손가락을 올려주세요\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4473,
+      "length": 8,
+      "value": "\"취소\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4517,
+      "length": 8,
+      "value": "\"확인\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4556,
+      "length": 57,
+      "value": "\"바이오 인증이 지원되지 않는 기기입니다\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4642,
+      "length": 15,
+      "value": "\"지원 불가\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4728,
+      "length": 41,
+      "value": "\"kNetworkReachabilityChangedNotification\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4817,
+      "length": 33,
+      "value": "\"MatrixMobilePaintViewController\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 3577,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3609,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3821,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3851,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3929,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3959,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4230,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4253,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 4338,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 4346,
+      "length": 4,
+      "value": "-1.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4594,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4608,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4742,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4765,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "FloatLiteral",
+      "offset": 362,
+      "length": 4,
+      "value": "12.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 491,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 810,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "StringLiteral",
+      "offset": 981,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1032,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1265,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1438,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "StringLiteral",
+      "offset": 1574,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1641,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1693,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LegacySignatureView.swift",
+      "kind": "StringLiteral",
+      "offset": 1855,
+      "length": 7,
+      "value": "\"clear\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/Line.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4922,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "Array",
+      "offset": 282,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 337,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 342,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 396,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 401,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 457,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 462,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 514,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 519,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 573,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 578,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 629,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/Legacy\/LinePoint.swift",
+      "kind": "IntegerLiteral",
+      "offset": 634,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/MatrixMobileSignPadPlugin.swift",
+      "kind": "Array",
+      "offset": 318,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/MatrixMobileSignPadPlugin.swift",
+      "kind": "BooleanLiteral",
+      "offset": 494,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 667,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1551,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1739,
+      "length": 2,
+      "value": "18"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1889,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1895,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1905,
+      "length": 3,
+      "value": "150"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1918,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 1946,
+      "length": 5,
+      "value": "\"pen\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1995,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2150,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2156,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2166,
+      "length": 3,
+      "value": "150"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2179,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 2207,
+      "length": 8,
+      "value": "\"eraser\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2259,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2416,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2422,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2432,
+      "length": 3,
+      "value": "150"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2445,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 2473,
+      "length": 9,
+      "value": "\"confirm\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2693,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2699,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2709,
+      "length": 3,
+      "value": "150"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2722,
+      "length": 2,
+      "value": "45"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 2750,
+      "length": 8,
+      "value": "\"cancel\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "FloatLiteral",
+      "offset": 3252,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 3617,
+      "length": 17,
+      "value": "\"MainFrameHeight\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 3798,
+      "length": 30,
+      "value": "\"MAINFRAME HEIGHT:\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3825,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 3827,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3879,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3881,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3885,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3898,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3900,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3904,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 4517,
+      "length": 30,
+      "value": "\"MAINFRAME HEIGHT:\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4544,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "StringLiteral",
+      "offset": 4546,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4598,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4600,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4604,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4617,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4619,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignPad\/MatrixMobileSignPadView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4623,
+      "length": 3,
+      "value": "400"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 309,
+      "length": 7,
+      "value": "\"title\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 348,
+      "length": 13,
+      "value": "\"description\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "Array",
+      "offset": 403,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "Array",
+      "offset": 451,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 471,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 501,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 5130,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 5181,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5360,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/VIewModel\/MatrixMobileSignatureViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5387,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 205,
+      "length": 14,
+      "value": "\"tapPenButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 272,
+      "length": 17,
+      "value": "\"tapEraserButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 343,
+      "length": 18,
+      "value": "\"tapConfirmButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 414,
+      "length": 17,
+      "value": "\"tapCancelButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 483,
+      "length": 16,
+      "value": "\"tapClearButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 553,
+      "length": 18,
+      "value": "\"closeSignPadView\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "FloatLiteral",
+      "offset": 730,
+      "length": 4,
+      "value": "24.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 755,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "IntegerLiteral",
+      "offset": 777,
+      "length": 3,
+      "value": "640"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "IntegerLiteral",
+      "offset": 801,
+      "length": 3,
+      "value": "480"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "FloatLiteral",
+      "offset": 827,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Model\/SignatureRequest.swift",
+      "kind": "FloatLiteral",
+      "offset": 853,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "FloatLiteral",
+      "offset": 398,
+      "length": 4,
+      "value": "12.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "FloatLiteral",
+      "offset": 443,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 729,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 862,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1223,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1452,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1592,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileSignPad\/Views\/SignatureView\/SignatureView.swift",
+      "kind": "StringLiteral",
+      "offset": 1813,
+      "length": 7,
+      "value": "\"clear\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 182,
+      "length": 6,
+      "value": "\"2130\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 222,
+      "length": 6,
+      "value": "\"2131\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 264,
+      "length": 6,
+      "value": "\"2132\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 328,
+      "length": 6,
+      "value": "\"2194\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 367,
+      "length": 6,
+      "value": "\"2193\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 399,
+      "length": 6,
+      "value": "\"2192\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 436,
+      "length": 6,
+      "value": "\"2195\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 491,
+      "length": 6,
+      "value": "\"2020\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 525,
+      "length": 6,
+      "value": "\"2017\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 580,
+      "length": 6,
+      "value": "\"2010\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 615,
+      "length": 6,
+      "value": "\"2011\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 651,
+      "length": 6,
+      "value": "\"2012\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 685,
+      "length": 6,
+      "value": "\"2019\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 741,
+      "length": 6,
+      "value": "\"2018\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 776,
+      "length": 6,
+      "value": "\"2021\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 810,
+      "length": 6,
+      "value": "\"2024\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 844,
+      "length": 6,
+      "value": "\"2025\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 901,
+      "length": 6,
+      "value": "\"2042\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 938,
+      "length": 6,
+      "value": "\"2041\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 980,
+      "length": 6,
+      "value": "\"2043\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1023,
+      "length": 6,
+      "value": "\"2044\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1061,
+      "length": 6,
+      "value": "\"2045\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1118,
+      "length": 6,
+      "value": "\"2071\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1181,
+      "length": 6,
+      "value": "\"2013\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1248,
+      "length": 6,
+      "value": "\"2160\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4130,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4136,
+      "length": 5,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4206,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4217,
+      "length": 16,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4243,
+      "length": 16,
+      "value": "2"
+    }
+  ]
+}

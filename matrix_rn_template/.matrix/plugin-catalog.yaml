@@ -1,0 +1,763 @@
+version: 1
+# always-linked artifact — plugin 활성/비활성과 무관하게 consumer 디렉토리
+# (client/matrix_{flutter,rn}_plugin/{android/libs,ios/Libs}, matrix_{android,ios}_template
+# 의 같은 위치) 에 항상 존재해야 하는 파일. matrix CLI plugin add/remove 시 cleanup
+# 루프가 이 목록을 보존한다. bash 측 동일 목록은 별도 관리 (scripts/lib/plugin-artifacts.sh
+# ALWAYS_LINKED_*, scripts/refresh-libs.sh L513/L553 4 종 list) — drift 방어 단위 테스트
+# cli/matrix_cli/test/plugins/plugin_catalog_always_linked_drift_test.dart 가 정합 검증.
+#
+# - android: prefix (버전 포함 파일명에 startsWith 매칭). 예: "matrix-mobile-core-1.3.10.aar"
+# - ios: 완전 파일명 (xcframework 디렉토리명 그대로)
+alwaysLinked:
+  android:
+    - matrix-mobile-core
+    - matrix-plugin-debugtools
+  ios:
+    - MatrixMobileCore.xcframework
+    - MatrixMobileDebugTools.xcframework
+    - GCDWebServers.xcframework      # Core 가 직접 import
+    - ZipArchive.xcframework         # Core 가 직접 import
+externalJsAliases:
+  owner: legacy-js-bridge
+  reason: Existing public JS bridge aliases without packaged native plugin artifacts.
+  aliases:
+    aos:
+      edgeAgent: EdgeAgentPlugin
+      fcm: FCMPlugin
+      gemini: GeminiPlugin
+      livebarcode: LiveBarcodePlugin
+    ios:
+      edgeAgent: MatrixMobileEdgeAgentPlugin
+      fcm: MatrixMobileFCMPlugin
+      gemini: MatrixMobileGeminiPlugin
+      livebarcode: MatrixMobileLiveBarcodePlugin
+# libraries — plugin 이 아닌 의존 라이브러리 (JS API·브릿지 dispatch 없음). plugin 표면
+#   (matrix plugin list / --all / validate 의 JS alias 검증) 에서 원천 제외된다. plugin 쪽
+#   `dependsOnLibraries.<platform>: [<library id>]` 로만 참조되며, 활성 plugin 중 하나라도
+#   의존하면 동봉되고 모두 제거되면 함께 제거된다 (transitive closure). 정합 검증은 matrix_cli
+#   validate_command.dart 가 수행.
+#   필드:
+#     id        : 라이브러리 식별자 (dependsOnLibraries 참조 키).
+#     form      : aar (Android) | xcframework (iOS).
+#     platforms : [android] | [ios].
+#     origin    : internal (repo 소스를 module 로 빌드) | external (prebuilt 복사).
+#     link      : onDependents (의존 plugin 활성 시점 동봉). always 는 alwaysLinked 예약값.
+#     artifacts : origin=internal 은 module + path (빌드 산출 경로), origin=external 은 path.
+libraries:
+  - id: common
+    title: Common (Internal Shared Module)
+    form: aar
+    platforms: [android]
+    origin: internal
+    link: onDependents
+    description: |
+      Plugin 간 공유 internal helper (AppCompat dialog context 등) 를 담는 모듈.
+      app/inAppUpdate/misc/storage/textScanner 가 dependsOnLibraries 로 의존.
+    artifacts:
+      android:
+        module: ':plugins:common'
+        path: android/output/1.3.10/aar/matrix-plugin-common-release.aar
+  - id: barcodescanner-core
+    title: Barcode Scanner Core (External)
+    form: aar
+    platforms: [android]
+    origin: external
+    link: onDependents
+    artifacts:
+      android:
+        path: android/libs/barcodescanner-core-2.1.5.aar
+  - id: BSImagePicker
+    title: BSImagePicker (External)
+    form: xcframework
+    platforms: [ios]
+    origin: external
+    link: onDependents
+    artifacts:
+      ios:
+        path: ios/MatrixMobilePlugin/Lib/BSImagePicker.xcframework
+  - id: RNCryptorKit
+    title: RNCryptorKit (External)
+    form: xcframework
+    platforms: [ios]
+    origin: external
+    link: onDependents
+    artifacts:
+      ios:
+        path: ios/MatrixMobilePlugin/Lib/RNCryptorKit.xcframework
+  - id: android-drawing
+    title: Android Drawing (External)
+    form: aar
+    platforms: [android]
+    origin: external
+    link: onDependents
+    artifacts:
+      android:
+        path: android/libs/android-drawing-1.1.0.aar
+# exposure — `matrix plugin add --all` 일괄 추가 대상 분류 (SoT: 본 catalog).
+#   public       : 별도 OS 권한이 필요 없는 일반 기능 plugin. --all 포함.
+#   permissioned : OS 권한(카메라/위치/저장소 등)을 요구하지만 사용자가 추가하는
+#                  기능 plugin. --all 포함. (public 과 CLI 동작은 동일 — 의미 구분용)
+#   internal     : 프레임워크 인프라 plugin (inAppUpdate 코어 업데이트). --all 제외 —
+#                  개별 `add <id>` 또는 dependsOnLibraries transitive closure 로만 편입.
+#                  제외 분기: matrix_cli plugin_command.dart
+#                  _resolveAllInstallableEntries (`== 'internal'`).
+#                  (common 공유 모듈은 plugin 이 아니라 위 libraries 섹션으로 이관됨.)
+plugins:
+  - id: app
+    title: App
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    dependsOnLibraries:
+      android: [common]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:app
+        path: plugins/app/android/matrix-plugin-app-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileApp
+        path: plugins/app/ios/MatrixMobileApp.xcframework
+    classes:
+      android: matrix.mobile.plugin.app.AppPlugin
+      ios: MatrixMobileApp.MatrixMobileAppPlugin
+  - id: audioRecorder
+    title: Audio Recorder
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:audiorecorder
+        path: plugins/audioRecorder/android/matrix-plugin-audiorecorder-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileAudioRecorder
+        path: plugins/audioRecorder/ios/MatrixMobileAudioRecorder.xcframework
+    permissions:
+      android:
+        - android.permission.RECORD_AUDIO
+        - android.permission.MODIFY_AUDIO_SETTINGS
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+      ios:
+        usageDescriptions:
+          NSMicrophoneUsageDescription: "음성 녹음을 위해 마이크에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.audiorecorder.AudioRecorderPlugin
+      ios: MatrixMobileAudioRecorder.MatrixMobileAudioRecorderPlugin
+  - id: barcode
+    title: Barcode Scanner
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    dependsOnLibraries:
+      android: [barcodescanner-core]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:barcode
+        path: plugins/barcode/android/matrix-plugin-barcode-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileScanner
+        path: plugins/barcode/ios/MatrixMobileScanner.xcframework
+    permissions:
+      android:
+        - android.permission.CAMERA
+        - android.permission.VIBRATE
+      ios:
+        usageDescriptions:
+          NSCameraUsageDescription: "바코드 및 QR 코드 인식을 위해 카메라에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.barcodescanner.BarcodePlugin
+      ios: MatrixMobileScanner.MatrixMobileScannerPlugin
+  - id: barcodeMLKit
+    title: Barcode ML Kit
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android]
+    exposure: permissioned
+    dependsOnLibraries:
+      android: [barcodescanner-core]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:barcodemlkit
+        path: plugins/barcodeMLKit/android/matrix-plugin-barcodemlkit-release.aar
+    permissions:
+      android:
+        - android.permission.CAMERA
+        - android.permission.VIBRATE
+    classes:
+      android: matrix.mobile.plugin.barcodescanner.mlkit.BarcodeMLKitPlugin
+  - id: biometric
+    title: Biometric
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    dependsOnLibraries:
+      ios: [RNCryptorKit]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:biometric
+        path: plugins/biometric/android/matrix-plugin-biometric-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileBiometric
+        path: plugins/biometric/ios/MatrixMobileBiometric.xcframework
+    permissions:
+      android:
+        - android.permission.USE_BIOMETRIC
+      ios:
+        usageDescriptions:
+          NSFaceIDUsageDescription: "본인 확인을 위해 Face ID를 사용합니다."
+    classes:
+      android: matrix.mobile.plugin.biometric.BiometricPlugin
+      ios: MatrixMobileBiometric.MatrixMobileBiometricPlugin
+  - id: camera
+    title: Camera
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:camera
+        path: plugins/camera/android/matrix-plugin-camera-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileCamera
+        path: plugins/camera/ios/MatrixMobileCamera.xcframework
+    permissions:
+      android:
+        - android.permission.CAMERA
+        - android.permission.FLASHLIGHT
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+      ios:
+        usageDescriptions:
+          NSCameraUsageDescription: "사진 및 동영상 촬영을 위해 카메라에 접근합니다."
+          NSLocationWhenInUseUsageDescription: "사진의 위치 정보 기록을 위해 위치에 접근합니다."
+          NSPhotoLibraryUsageDescription: "사진 보관함에서 이미지를 불러옵니다."
+          NSPhotoLibraryAddUsageDescription: "촬영한 사진을 사진 보관함에 저장합니다."
+    classes:
+      android: matrix.mobile.plugin.camera.CameraLauncher
+      ios: MatrixMobileCamera.MatrixMobileCameraPlugin
+  - id: contents
+    title: Contents
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    dependsOnLibraries:
+      ios: [BSImagePicker]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:contents
+        path: plugins/contents/android/matrix-plugin-contents-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileContents
+        path: plugins/contents/ios/MatrixMobileContents.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+        - android.permission.POST_NOTIFICATIONS
+      ios:
+        usageDescriptions:
+          NSPhotoLibraryUsageDescription: "사진 보관함의 미디어 파일에 접근합니다."
+          NSPhotoLibraryAddUsageDescription: "선택한 미디어 파일을 사진 보관함에 저장합니다."
+    classes:
+      android: matrix.mobile.plugin.contents.ContentsPlugin
+      ios: MatrixMobileContents.MatrixMobileContentsPlugin
+  - id: device
+    title: Device
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:device
+        path: plugins/device/android/matrix-plugin-device-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileDevice
+        path: plugins/device/ios/MatrixMobileDevice.xcframework
+    classes:
+      android: matrix.mobile.plugin.device.DevicePlugin
+      ios: MatrixMobileDevice.MatrixMobileDevicePlugin
+  - id: digitalInk
+    title: Digital Ink
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:digitalink
+        path: plugins/digitalInk/android/matrix-plugin-digitalink-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileDigitalInk
+        path: plugins/digitalInk/ios/MatrixMobileDigitalInk.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+    classes:
+      android: matrix.mobile.plugin.digitalink.DigitalInkPlugin
+      ios: MatrixMobileDigitalInk.MatrixMobileDigitalInkPlugin
+  - id: geolocation
+    title: Geolocation
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:geolocation
+        path: plugins/geolocation/android/matrix-plugin-geolocation-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileGeolocation
+        path: plugins/geolocation/ios/MatrixMobileGeolocation.xcframework
+    permissions:
+      android:
+        - android.permission.ACCESS_COARSE_LOCATION
+        - android.permission.ACCESS_FINE_LOCATION
+      ios:
+        usageDescriptions:
+          NSLocationWhenInUseUsageDescription: "현재 위치 확인을 위해 위치 정보에 접근합니다."
+          NSLocationAlwaysAndWhenInUseUsageDescription: "백그라운드에서도 위치 정보를 활용합니다."
+    classes:
+      android: matrix.mobile.plugin.geolocation.GeolocationPlugin
+      ios: MatrixMobileGeolocation.MatrixMobileGeolocationPlugin
+  - id: idCapture
+    title: ID Capture
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:idcapture
+        path: plugins/idCapture/android/matrix-plugin-idcapture-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileIDCapture
+        path: plugins/idCapture/ios/MatrixMobileIDCapture.xcframework
+    permissions:
+      android:
+        - android.permission.CAMERA
+      ios:
+        usageDescriptions:
+          NSCameraUsageDescription: "신분증 촬영을 위해 카메라에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.idcapture.IDCapturePlugin
+      ios: MatrixMobileIDCapture.MatrixMobileIDCapturePlugin
+  - id: inAppUpdate
+    title: In-App Update
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: internal
+    dependsOnLibraries:
+      android: [common]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:inappupdate
+        path: plugins/inAppUpdate/android/matrix-plugin-inappupdate-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileInAppUpdate
+        path: plugins/inAppUpdate/ios/MatrixMobileInAppUpdate.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+    classes:
+      android: matrix.mobile.plugin.iau.InAppUpdatePlugin
+      ios: MatrixMobileInAppUpdate.MatrixMobileInAppUpdatePlugin
+  - id: log
+    title: Log
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:log
+        path: plugins/log/android/matrix-plugin-log-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileLogger
+        path: plugins/log/ios/MatrixMobileLogger.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+    classes:
+      android: matrix.mobile.plugin.log.LogPlugin
+      ios: MatrixMobileLogger.MatrixMobileLoggerPlugin
+  - id: misc
+    title: Misc
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    dependsOnLibraries:
+      android: [common]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:misc
+        path: plugins/misc/android/matrix-plugin-misc-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileMisc
+        path: plugins/misc/ios/MatrixMobileMisc.xcframework
+    permissions:
+      android:
+        - android.permission.ACCESS_NETWORK_STATE
+        - android.permission.ACCESS_WIFI_STATE
+      ios:
+        usageDescriptions:
+          NSContactsUsageDescription: "연락처 정보를 불러오기 위해 연락처에 접근합니다."
+          NSLocationWhenInUseUsageDescription: "위치 기반 부가 기능을 위해 위치 정보에 접근합니다."
+          NSLocationAlwaysAndWhenInUseUsageDescription: "위치 기반 부가 기능을 위해 위치 정보에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.misc.MiscPlugin
+      ios: MatrixMobileMisc.MatrixMobileMiscPlugin
+  - id: network
+    title: Network Status
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:network
+        path: plugins/network/android/matrix-plugin-network-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileNetwork
+        path: plugins/network/ios/MatrixMobileNetwork.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+        - android.permission.ACCESS_NETWORK_STATE
+        - android.permission.ACCESS_WIFI_STATE
+        - android.permission.ACCESS_FINE_LOCATION
+      ios:
+        usageDescriptions:
+          NSLocationWhenInUseUsageDescription: "Wi-Fi 네트워크 정보 확인을 위해 위치 정보에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.networkinformation.NetworkManager
+      ios: MatrixMobileNetwork.MatrixMobileNetworkPlugin
+  - id: paint
+    title: Paint
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    dependsOnLibraries:
+      android: [android-drawing]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:paint
+        path: plugins/paint/android/matrix-plugin-paint-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobilePaint
+        path: plugins/paint/ios/MatrixMobilePaint.xcframework
+    classes:
+      android: matrix.mobile.plugin.paint.PaintPlugin
+      ios: MatrixMobilePaint.MatrixMobilePaintPlugin
+  - id: prompter
+    title: Prompter
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [ios]
+    exposure: public
+    artifacts:
+      ios:
+        type: xcframework
+        module: MatrixMobilePrompter
+        path: plugins/prompter/ios/MatrixMobilePrompter.xcframework
+    classes:
+      ios: MatrixMobilePrompter.MatrixMobilePrompterPlugin
+  - id: screen
+    title: Screen
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:screen
+        path: plugins/screen/android/matrix-plugin-screen-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileScreen
+        path: plugins/screen/ios/MatrixMobileScreen.xcframework
+    permissions:
+      android:
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+    classes:
+      android: matrix.mobile.plugin.screen.ScreenPlugin
+      ios: MatrixMobileScreen.MatrixMobileScreenPlugin
+  - id: screenProtector
+    title: Screen Protector
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:screenprotector
+        path: plugins/screenProtector/android/matrix-plugin-screenprotector-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileScreenProtector
+        path: plugins/screenProtector/ios/MatrixMobileScreenProtector.xcframework
+    classes:
+      android: matrix.mobile.plugin.screenprotector.ScreenProtectorPlugin
+      ios: MatrixMobileScreenProtector.MatrixMobileScreenProtectorPlugin
+  - id: screenRecorder
+    title: Screen Recorder
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:screenrecorder
+        path: plugins/screenRecorder/android/matrix-plugin-screenrecorder-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileScreenRecorder
+        path: plugins/screenRecorder/ios/MatrixMobileScreenRecorder.xcframework
+    permissions:
+      android:
+        - android.permission.FOREGROUND_SERVICE
+        - android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+        - android.permission.POST_NOTIFICATIONS
+        - android.permission.SYSTEM_ALERT_WINDOW
+      ios:
+        usageDescriptions:
+          NSMicrophoneUsageDescription: "화면 녹화 시 음성을 함께 녹음하기 위해 마이크에 접근합니다."
+          NSPhotoLibraryAddUsageDescription: "녹화한 영상을 사진 보관함에 저장합니다."
+    classes:
+      android: matrix.mobile.plugin.screenrecorder.ScreenRecorderPlugin
+      ios: MatrixMobileScreenRecorder.MatrixMobileScreenRecorderPlugin
+  - id: signPad
+    title: Sign Pad
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [ios]
+    exposure: public
+    artifacts:
+      ios:
+        type: xcframework
+        module: MatrixMobileSignPad
+        path: plugins/signPad/ios/MatrixMobileSignPad.xcframework
+    classes:
+      ios: MatrixMobileSignPad.MatrixMobileSignPadPlugin
+  - id: speech
+    title: Speech
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:speech
+        path: plugins/speech/android/matrix-plugin-speech-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileSpeech
+        path: plugins/speech/ios/MatrixMobileSpeech.xcframework
+    permissions:
+      android:
+        - android.permission.RECORD_AUDIO
+      ios:
+        usageDescriptions:
+          NSMicrophoneUsageDescription: "음성 인식을 위해 마이크에 접근합니다."
+          NSSpeechRecognitionUsageDescription: "음성을 텍스트로 변환하기 위해 음성 인식 기능을 사용합니다."
+    classes:
+      android: matrix.mobile.plugin.speech.SpeechPlugin
+      ios: MatrixMobileSpeech.MatrixMobileSpeechPlugin
+  - id: storage
+    title: Storage
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    dependsOnLibraries:
+      android: [common]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:storage
+        path: plugins/storage/android/matrix-plugin-storage-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileStorage
+        path: plugins/storage/ios/MatrixMobileStorage.xcframework
+    permissions:
+      android:
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+    classes:
+      android: matrix.mobile.plugin.storage.StoragePlugin
+      ios: MatrixMobileStorage.MatrixMobileStoragePlugin
+  - id: textScanner
+    title: Text Scanner
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    dependsOnLibraries:
+      android: [common]
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:textscanner
+        path: plugins/textScanner/android/matrix-plugin-textscanner-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileTextScanner
+        path: plugins/textScanner/ios/MatrixMobileTextScanner.xcframework
+    permissions:
+      android:
+        - android.permission.CAMERA
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+      ios:
+        usageDescriptions:
+          NSCameraUsageDescription: "문자 인식을 위해 카메라에 접근합니다."
+          NSPhotoLibraryUsageDescription: "사진 속 문자 인식을 위해 사진 보관함에 접근합니다."
+    classes:
+      android: matrix.mobile.plugin.textscanner.TextScannerPlugin
+      ios: MatrixMobileTextScanner.MatrixMobileTextScannerPlugin
+  - id: view
+    title: View
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: public
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:view
+        path: plugins/view/android/matrix-plugin-view-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileView
+        path: plugins/view/ios/MatrixMobileView.xcframework
+    permissions:
+      android:
+        - android.permission.POST_NOTIFICATIONS
+    classes:
+      android: matrix.mobile.plugin.view.ViewPlugin
+      ios: MatrixMobileView.MatrixMobileViewPlugin
+  - id: websquare
+    title: WebSquare
+    builtin: true
+    debugOnly: false
+    pluginVersion: 1.3.10
+    compatibleCore: ">=1.3.10 <1.4.0"
+    platforms: [android, ios]
+    exposure: permissioned
+    artifacts:
+      android:
+        type: aar
+        module: :plugins:websquare
+        path: plugins/websquare/android/matrix-plugin-websquare-release.aar
+      ios:
+        type: xcframework
+        module: MatrixMobileWebSquare
+        path: plugins/websquare/ios/MatrixMobileWebSquare.xcframework
+    permissions:
+      android:
+        - android.permission.INTERNET
+        - android.permission.READ_EXTERNAL_STORAGE
+        - android.permission.WRITE_EXTERNAL_STORAGE
+    classes:
+      android: matrix.mobile.plugin.websquare.WebSquarePlugin
+      ios: MatrixMobileWebSquare.MatrixMobileWebSquarePlugin

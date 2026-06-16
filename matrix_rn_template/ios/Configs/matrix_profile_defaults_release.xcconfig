@@ -1,0 +1,7 @@
+// Release configuration entry point (W6 finalize: Configuration 별 xcconfig 분리)
+//
+// matrix_profile_defaults_debug.xcconfig 와 대칭. Configuration 별 Pods xcconfig 만 다르고
+// 나머지 chain (matrix_profile_defaults_common → matrix_profile) 은 동일하다.
+
+#include? "../Pods/Target Support Files/Pods-MatrixRNTemplate/Pods-MatrixRNTemplate.release.xcconfig"
+#include "matrix_profile_defaults_common.xcconfig"

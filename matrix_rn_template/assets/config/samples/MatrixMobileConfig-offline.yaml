@@ -1,0 +1,36 @@
+# =============================================================================
+# Offline Profile (오프라인 모드)
+# =============================================================================
+# 네트워크 연결 없이 로컬 리소스만으로 동작하는 설정입니다.
+# useOfflineMode: true로 서버 조회를 하지 않습니다.
+#
+# [샘플] 이 파일은 샘플입니다. config/ 루트에 복사하여 사용하세요.
+#   cp samples/MatrixMobileConfig-offline.yaml MatrixMobileConfig-offline.yaml
+# =============================================================================
+
+applicationId: matrix.mobile.template.offline
+appName: MatrixMobile (Offline)
+appVersion: 0.0.1
+appVersionCode: 1
+minSdkVersion: 24
+minDeploymentTarget: 13
+useServerSelectScreen: false
+useLocalLicenseVerification: false
+
+# 오프라인 전용 웹뷰
+webViews:
+  - tag: main
+    name: Offline WebView
+    server:
+      name: Offline Server
+      appId: matrix.mobile.offline
+      url: http://localhost:8080
+      # Offline 모드 필수 설정
+      startPage: /ui/offline/main.xml
+      serviceFilter: .do,.wq,.jsp
+      frameworkType: websquare
+    options:
+      useOfflineMode: true          # 오프라인 모드 활성화
+      useAllRemote: false
+      matrixMobileServlet: matrix-mobile
+      useDebugTools: false                       # DebugTools FAB 노출. debug 빌드 + true 동시 만족 시 활성 — release 는 항상 비활성

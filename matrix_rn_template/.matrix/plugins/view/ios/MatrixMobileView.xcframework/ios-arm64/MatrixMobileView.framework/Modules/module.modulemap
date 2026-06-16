@@ -1,0 +1,4 @@
+framework module MatrixMobileView {
+  header "MatrixMobileView-Swift.h"
+  requires objc
+}

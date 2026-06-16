@@ -1,0 +1,813 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "MatrixMobileMisc",
+    "printedName": "MatrixMobileMisc",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Photos",
+        "printedName": "Photos",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreLocation",
+        "printedName": "CoreLocation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreLocation",
+        "printedName": "CoreLocation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "MessageUI",
+        "printedName": "MessageUI",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Contacts",
+        "printedName": "Contacts",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "ContactsUI",
+        "printedName": "ContactsUI",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreTelephony",
+        "printedName": "CoreTelephony",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreTelephony",
+        "printedName": "CoreTelephony",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "SystemConfiguration",
+        "printedName": "SystemConfiguration",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreLocation",
+        "printedName": "CoreLocation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "MatrixMobileCore",
+        "printedName": "MatrixMobileCore",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "MatrixMobileMisc"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 235,
+      "length": 34,
+      "value": "\"matrix.mobile.MatrixMobilePlugin\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 326,
+      "length": 28,
+      "value": "\"matrix.mobile.MatrixMobile\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4251,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4288,
+      "length": 3,
+      "value": "101"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4344,
+      "length": 3,
+      "value": "102"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4399,
+      "length": 44,
+      "value": "\"홈 버튼에 손가락을 올려주세요\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4473,
+      "length": 8,
+      "value": "\"취소\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4517,
+      "length": 8,
+      "value": "\"확인\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4556,
+      "length": 57,
+      "value": "\"바이오 인증이 지원되지 않는 기기입니다\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4642,
+      "length": 15,
+      "value": "\"지원 불가\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4728,
+      "length": 41,
+      "value": "\"kNetworkReachabilityChangedNotification\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 4817,
+      "length": 33,
+      "value": "\"MatrixMobilePaintViewController\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 3577,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3609,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3821,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3851,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3929,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3959,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4230,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4253,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 4338,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "FloatLiteral",
+      "offset": 4346,
+      "length": 4,
+      "value": "-1.0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4594,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4608,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4742,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Extensions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4765,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 433,
+      "length": 4,
+      "value": "\"on\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 453,
+      "length": 5,
+      "value": "\"off\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 522,
+      "length": 39,
+      "value": "\"Location Services are not determined.\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 584,
+      "length": 35,
+      "value": "\"Location Services are restricted.\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 638,
+      "length": 31,
+      "value": "\"Location Services are denied.\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 692,
+      "length": 31,
+      "value": "\"Location services are enabled\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/MatrixMobileMisc\/MatrixMobileSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 753,
+      "length": 35,
+      "value": "\"Location services are not enabled\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 205,
+      "length": 14,
+      "value": "\"tapPenButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 272,
+      "length": 17,
+      "value": "\"tapEraserButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 343,
+      "length": 18,
+      "value": "\"tapConfirmButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 414,
+      "length": 17,
+      "value": "\"tapCancelButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 483,
+      "length": 16,
+      "value": "\"tapClearButton\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Extensions\/Notification+Extensions.swift",
+      "kind": "StringLiteral",
+      "offset": 553,
+      "length": 18,
+      "value": "\"closeSignPadView\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 182,
+      "length": 6,
+      "value": "\"2130\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 222,
+      "length": 6,
+      "value": "\"2131\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 264,
+      "length": 6,
+      "value": "\"2132\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 328,
+      "length": 6,
+      "value": "\"2194\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 367,
+      "length": 6,
+      "value": "\"2193\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 399,
+      "length": 6,
+      "value": "\"2192\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 436,
+      "length": 6,
+      "value": "\"2195\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 491,
+      "length": 6,
+      "value": "\"2020\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 525,
+      "length": 6,
+      "value": "\"2017\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 580,
+      "length": 6,
+      "value": "\"2010\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 615,
+      "length": 6,
+      "value": "\"2011\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 651,
+      "length": 6,
+      "value": "\"2012\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 685,
+      "length": 6,
+      "value": "\"2019\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 741,
+      "length": 6,
+      "value": "\"2018\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 776,
+      "length": 6,
+      "value": "\"2021\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 810,
+      "length": 6,
+      "value": "\"2024\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 844,
+      "length": 6,
+      "value": "\"2025\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 901,
+      "length": 6,
+      "value": "\"2042\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 938,
+      "length": 6,
+      "value": "\"2041\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 980,
+      "length": 6,
+      "value": "\"2043\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1023,
+      "length": 6,
+      "value": "\"2044\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1061,
+      "length": 6,
+      "value": "\"2045\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1118,
+      "length": 6,
+      "value": "\"2071\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1181,
+      "length": 6,
+      "value": "\"2013\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "StringLiteral",
+      "offset": 1248,
+      "length": 6,
+      "value": "\"2160\""
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4130,
+      "length": 4,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4136,
+      "length": 5,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4206,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4217,
+      "length": 16,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/jihoon\/develope\/Matrix_Mobile_V2\/client\/matrix_native_plugins\/ios\/MatrixMobilePlugin\/Common\/StatusCode.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4243,
+      "length": 16,
+      "value": "2"
+    }
+  ]
+}

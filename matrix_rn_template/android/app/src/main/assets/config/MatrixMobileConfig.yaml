@@ -1,0 +1,24 @@
+# =============================================================================
+# Matrix Mobile 설정 파일 (메인)
+# =============================================================================
+# 이 파일은 활성 프로파일만 지정합니다.
+# 실제 앱 설정은 MatrixMobileConfig-{active}.yaml 파일에서 관리합니다.
+#
+# 디렉토리 구조:
+#   - config/MatrixMobileConfig.yaml                  (이 파일 — active 스위처)
+#   - config/MatrixMobileConfig-{name}.yaml           (사용자 프로파일)
+#   - config/samples/MatrixMobileConfig-{name}.yaml   (참고용 — 자동 사용 안 함, 쓰려면 config/ 로 복사)
+#
+# 사용 가능한 기본 프로파일:
+#   - simple  : 가장 간단한 Online 모드 + MRE 서버 (기본값, 개발 친화)
+#   - offline : 오프라인 전용 모드 (네트워크 없이 로컬 리소스만 사용)
+#   - product : 프로덕션 배포용 (보안 강화: isInspectable/isLoggable=false)
+#
+# 프로파일 변경 방법:
+#   1) active 값을 직접 변경: active: product
+#   2) CLI 사용: matrix config switch <profile-name>
+# =============================================================================
+matrixMobile:
+  # 활성 프로파일 — 빌드 시 MatrixMobileConfig-{active}.yaml 파일이 로드됩니다.
+  # 가능한 값: simple | offline | product | (사용자 정의)
+  active: simple

@@ -1,0 +1,4 @@
+framework module MatrixMobileStorage {
+  header "MatrixMobileStorage-Swift.h"
+  requires objc
+}

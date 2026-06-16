@@ -1,0 +1,35 @@
+require_relative '../node_modules/react-native/scripts/react_native_pods'
+
+platform :ios, '15.1'
+prepare_react_native_project!
+
+linkage = ENV['USE_FRAMEWORKS']
+if linkage
+  Pod::UI.puts "Configuring Pod with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+end
+
+target 'MatrixRNTemplate' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    :app_path => "#{Pod::Config.instance.installation_root}/.."
+  )
+
+  post_install do |installer|
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false
+    )
+
+    # W6 finalize: matrix_profile(_defaults) include 자동 삽입 / target.base_configuration_reference
+    # 강제 set Hook 은 모두 제거되었다. 대신 Configs/matrix_profile_defaults_{debug,release}.xcconfig
+    # 진입 파일이 Pods xcconfig 를 #include? 한 후 matrix_profile_defaults_common 을 #include 하여
+    # matrix metadata + YAML override (matrix_profile.xcconfig chain) 를 모두 평가한다.
+    # 결과적으로 cocoapods 의 자연스러운 target.baseConfigurationReference auto-set 동작과
+    # 충돌하지 않으면서 ${PODS_ROOT} 등 Pods 변수 + PRODUCT_BUNDLE_IDENTIFIER 등 matrix 메타가
+    # 동시에 target-level 에서 evaluate 된다.
+  end
+end

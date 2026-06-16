@@ -1,0 +1,4 @@
+framework module MatrixMobileBiometric {
+  header "MatrixMobileBiometric-Swift.h"
+  requires objc
+}

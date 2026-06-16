@@ -1,0 +1,4 @@
+framework module MatrixMobileScreenRecorder {
+  header "MatrixMobileScreenRecorder-Swift.h"
+  requires objc
+}

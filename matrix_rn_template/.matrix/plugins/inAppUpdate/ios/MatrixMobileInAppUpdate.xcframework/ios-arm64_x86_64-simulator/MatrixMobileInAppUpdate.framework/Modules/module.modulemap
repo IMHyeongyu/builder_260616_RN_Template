@@ -1,0 +1,4 @@
+framework module MatrixMobileInAppUpdate {
+  header "MatrixMobileInAppUpdate-Swift.h"
+  requires objc
+}

@@ -1,0 +1,4 @@
+framework module MatrixMobileGeolocation {
+  header "MatrixMobileGeolocation-Swift.h"
+  requires objc
+}

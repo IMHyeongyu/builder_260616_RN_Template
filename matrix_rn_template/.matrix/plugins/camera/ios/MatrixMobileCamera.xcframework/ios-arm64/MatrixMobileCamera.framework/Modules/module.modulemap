@@ -1,0 +1,4 @@
+framework module MatrixMobileCamera {
+  header "MatrixMobileCamera-Swift.h"
+  requires objc
+}

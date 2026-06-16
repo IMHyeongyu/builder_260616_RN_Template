@@ -1,0 +1,35 @@
+buildscript {
+    ext {
+        buildToolsVersion = "35.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 36
+        targetSdkVersion = 36
+        ndkVersion = "27.0.12077973"
+        kotlinVersion = "2.2.20"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.11.1")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:${kotlinVersion}")
+        classpath("org.yaml:snakeyaml:2.5")
+        classpath("com.google.code.gson:gson:2.11.0")
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("${rootDir}/../node_modules/react-native/android") }
+        maven { url = uri("https://jitpack.io") }
+        flatDir {
+            dirs("${rootProject.projectDir.parentFile.parentFile}/matrix_native_plugins/android/libs")
+        }
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"

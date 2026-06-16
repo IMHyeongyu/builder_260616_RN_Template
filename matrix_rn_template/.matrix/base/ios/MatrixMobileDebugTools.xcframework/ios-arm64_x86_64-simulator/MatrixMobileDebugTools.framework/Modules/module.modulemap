@@ -1,0 +1,4 @@
+framework module MatrixMobileDebugTools {
+  header "MatrixMobileDebugTools-Swift.h"
+  requires objc
+}

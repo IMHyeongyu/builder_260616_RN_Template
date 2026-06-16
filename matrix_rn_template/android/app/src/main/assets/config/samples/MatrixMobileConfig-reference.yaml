@@ -1,0 +1,135 @@
+# =============================================================================
+# Reference Profile (참고용: 모든 옵션 포함)
+# =============================================================================
+# 이 프로파일은 v2 구조에서 사용 가능한 모든 설정 옵션을 보여주는 참고용입니다.
+# 실제 사용 시에는 필요한 옵션만 선택하여 사용하세요.
+#
+# [샘플] 이 파일은 샘플입니다. config/ 루트에 복사하여 사용하세요.
+#   cp samples/MatrixMobileConfig-reference.yaml MatrixMobileConfig-reference.yaml
+# =============================================================================
+
+# ========== 앱 기본 정보 ==========
+applicationId: matrix.mobile.reference           # Android applicationId, iOS Bundle ID
+appName: MatrixMobile (Full Reference)           # 앱 설치 시 표시되는 이름
+appVersion: 1.0.0                                # 앱 버전 (예: 1.0.0)
+appVersionCode: 1                                # 앱 버전 코드 (정수, 예: 1, 2, 3...)
+minSdkVersion: 24                                # Android 최소 SDK 버전 (24 = Android 7.0)
+minDeploymentTarget: 13                          # iOS 최소 배포 타겟 버전
+
+# ========== Flutter UI 설정 ==========
+useServerSelectScreen: true                      # 서버 선택 화면 표시 여부 (true: 표시, false: 자동 선택)
+useFlutter: true                                 # Flutter UI 사용 여부 (true: Flutter UI, false: Native UI)
+useLocalLicenseVerification: false                  # 로컬 라이선스 검증 사용 여부 (true: 오프라인 검증, false: 서버 검증)
+
+# ========== 웹뷰 배열 (v2 구조) ==========
+# 각 웹뷰는 독립적인 서버 연결과 옵션을 가집니다.
+webViews:
+  # ---------- 메인 웹뷰 (모든 옵션 포함) ----------
+  - tag: main                                    # 웹뷰 식별자 (고유값, 예: main, sub, local)
+    name: 메인 웹뷰 (모든 옵션)                   # 웹뷰 표시 이름 (서버 선택 화면에 표시)
+
+    # ----- 서버 정보 -----
+    server:
+      name: MatrixMobile Full Server             # 서버 표시 이름
+      appId: matrix.mobile.mre                   # 서버에 등록된 앱 ID
+      url: https://mre.inswave.kr                # 서버 기본 URL (프로토콜 포함)
+      context: /                                 # URL 경로 (선택, 기본값: /)
+      localWebServerPort: 24680                  # 로컬 웹서버 포트 (iOS 전용, 기본값: 24680)
+
+      # ================================================================
+      # [Offline 모드 전용 기본값]
+      # 아래 3개 필드는 오프라인 모드(options.useOfflineMode: true)에서만 사용됩니다.
+      # 온라인 모드에서는 서버의 MatrixMobile 설정 조회 응답(matrixMobile.{startPage,
+      # serviceFilter, frameworkType})으로 무조건 덮어쓰기 때문에 로컬 값은 무시됩니다.
+      #   - Offline 최초: 이 기본값 사용
+      #   - Offline 재기동: 저장된 serverConfig 우선, 없으면 이 기본값 사용
+      #   - Online: 서버 응답값으로 덮어씀 → 이 필드들은 생략 가능
+      # ================================================================
+      startPage: /ui/main.xml                    # [Offline 전용] 시작 페이지 경로
+      serviceFilter: .do,.wq,.jsp,.pwkjson       # [Offline 전용] 서비스 필터 (쉼표 구분)
+      frameworkType: websquare                   # [Offline 전용] 프레임워크 타입 (websquare, html5)
+
+    # ----- 웹뷰 옵션 -----
+    options:
+      # ========== 공통 옵션 (Android/iOS 모두 적용) ==========
+      useAllRemote: false                        # 모든 리소스를 서버에서 로드 (true: 서버, false: 로컬)
+      useOfflineMode: false                      # 오프라인 모드 (true: 오프라인, false: 온라인)
+      matrixMobileServlet: matrix-mobile         # Matrix Mobile 서블릿 이름 (기본값: matrix-mobile)
+
+      # ----- v2.1: 공통 영역으로 이동된 필드 -----
+      integratedRefreshUpdateType: COMPLEX       # 리소스 업데이트 타입 (COMPLEX, MANAGER, SIMPLE)
+      isWebsquare: true                          # Websquare 사용 여부 (true: Websquare, false: 일반 웹)
+      websquareSpVersion: "5.3"                  # Websquare SP 버전 (예: "5.0", "5.3")
+      isInspectable: true                        # WebView 디버깅 인스펙터 (Android: Chrome DevTools, iOS: Safari Inspector, 프로덕션: false)
+      useDebugTools: false                       # 디버깅 툴 플러그인 on/off (FAB 오버레이, 로그뷰어, 네트워크 모니터 등). Release 빌드에서는 항상 비활성.
+
+      # ========== Android 전용 옵션 ==========
+      android:
+        # ----- 기본 옵션 (필수) -----
+        useOnBackPressed: true                   # 뒤로가기 버튼 처리 (true: 웹뷰 히스토리, false: 앱 종료)
+        useFileDownloadLikeBrowser: true         # 브라우저처럼 파일 다운로드 (true: 다운로드, false: 직접 처리)
+        usePostMessage: true                     # PostMessage 사용 여부 (true: PostMessage, false: Legacy Bridge)
+
+        # ----- Android 전용 확장 필드 (선택) -----
+        storagePath: /data/data/matrix.mobile.reference/files  # 스토리지 경로 (런타임 자동 설정 권장)
+        webViewId: main_webview                  # 웹뷰 ID (디버깅용)
+        webViewFontList:                         # 웹뷰에서 사용할 폰트 목록
+          - NanumGothic.ttf
+          - NanumMyeongjo.ttf
+          - CustomFont.ttf
+        exceptionServiceFilterList:              # 예외 서비스 필터 목록 (확장자)
+          - .do
+          - .wq
+          - .jsp
+          - .html
+        useUserResources: false                  # 사용자 리소스 사용 여부
+
+      # ========== iOS 전용 옵션 ==========
+      ios:
+        # ----- 기본 옵션 (필수) -----
+        syncLocalhostCookie: false               # localhost 쿠키 동기화 여부
+        useUserResources: false                  # 사용자 리소스 사용 여부
+
+  # ---------- 서브 웹뷰 (최소 옵션) ----------
+  - tag: sub
+    name: 서브 웹뷰 (최소 옵션)
+    server:
+      name: Sub Server
+      appId: matrix.mobile.sub
+      url: https://sub.example.com
+      startPage: /ui/sub/main.xml
+      frameworkType: websquare
+    # options 생략 시 기본값 자동 적용
+
+  # ---------- 로컬 테스트 웹뷰 (PostMessage 사용) ----------
+  # [보안 경고] useOfflineMode: true 와 isInspectable: true 조합은 로컬 개발/테스트 전용입니다.
+  #   - Offline 모드: MatrixMobilePostMessage origin 검증이 "*" 로 허용됨
+  #   - isInspectable: Chrome DevTools / Safari Web Inspector 로 DOM·JS 브릿지 접근 가능
+  #   - 두 값이 동시에 true 인 상태로 배포 시 외부 페이지를 통한 브릿지 공격 경로가 노출될 수 있습니다.
+  #   - 프로덕션 빌드에서는 반드시 isInspectable: false 로 전환하세요.
+  - tag: local
+    name: 로컬 테스트 서버
+    server:
+      name: Local Test Server
+      appId: matrix.mobile.local
+      url: http://192.168.1.100:8080
+      startPage: /index.html                     # 로컬 테스트 시작 페이지
+      serviceFilter: .do,.jsp
+      frameworkType: html5                       # 일반 HTML5 웹앱
+    options:
+      useAllRemote: false
+      useOfflineMode: true                       # 로컬 테스트는 오프라인 모드
+      matrixMobileServlet: matrix-mobile
+      integratedRefreshUpdateType: MANAGER
+      isWebsquare: false
+      isInspectable: true                        # 로컬 테스트 전용 — 프로덕션은 반드시 false
+      useDebugTools: false                       # 디버깅 툴 플러그인 on/off (FAB 오버레이, 로그뷰어, 네트워크 모니터 등). Release 빌드에서는 항상 비활성.
+
+      android:
+        useOnBackPressed: true
+        useFileDownloadLikeBrowser: false
+        usePostMessage: true                     # 로컬 테스트는 PostMessage 권장
+        webViewId: local_webview
+
+      ios:
+        syncLocalhostCookie: true                # localhost 쿠키 동기화

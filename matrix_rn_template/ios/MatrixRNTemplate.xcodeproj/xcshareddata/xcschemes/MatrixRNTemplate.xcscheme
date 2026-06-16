@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "1600"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES"
+      runPostActionsOnFailure = "NO">
+      <PreActions>
+         <ExecutionAction
+            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
+            <ActionContent
+               title = "Apply MatrixMobile Profile"
+               scriptText = "#!/bin/bash&#10;# MatrixMobile Pre-action: YAML → xcconfig (before build starts)&#10;set -euo pipefail&#10;BUNDLED=&quot;${SRCROOT}/scripts/apply-profile.sh&quot;&#10;MONOREPO=&quot;${SRCROOT}/../../../scripts/apply-profile.sh&quot;&#10;if [ -f &quot;$BUNDLED&quot; ]; then&#10;    ( cd &quot;${SRCROOT}&quot; &amp;&amp; bash &quot;$BUNDLED&quot; &quot;..&quot; )&#10;elif [ -f &quot;$MONOREPO&quot; ]; then&#10;    ( cd &quot;${SRCROOT}/../../..&quot; &amp;&amp; bash &quot;$MONOREPO&quot; &quot;client/matrix_rn_template&quot; )&#10;else&#10;    echo &quot;error: apply-profile.sh not found at $BUNDLED or $MONOREPO&quot; &gt;&amp;2&#10;    exit 1&#10;fi&#10;sync&#10;">
+               <EnvironmentBuildable>
+                  <BuildableReference
+                     BuildableIdentifier = "primary"
+                     BlueprintIdentifier = "F35AE3A804E77B519921EC33"
+                     BuildableName = "MatrixRNTemplate.app"
+                     BlueprintName = "MatrixRNTemplate"
+                     ReferencedContainer = "container:MatrixRNTemplate.xcodeproj">
+                  </BuildableReference>
+               </EnvironmentBuildable>
+            </ActionContent>
+         </ExecutionAction>
+      </PreActions>
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "F35AE3A804E77B519921EC33"
+               BuildableName = "MatrixRNTemplate.app"
+               BlueprintName = "MatrixRNTemplate"
+               ReferencedContainer = "container:MatrixRNTemplate.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "F35AE3A804E77B519921EC33"
+            BuildableName = "MatrixRNTemplate.app"
+            BlueprintName = "MatrixRNTemplate"
+            ReferencedContainer = "container:MatrixRNTemplate.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+      </Testables>
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "F35AE3A804E77B519921EC33"
+            BuildableName = "MatrixRNTemplate.app"
+            BlueprintName = "MatrixRNTemplate"
+            ReferencedContainer = "container:MatrixRNTemplate.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "F35AE3A804E77B519921EC33"
+            BuildableName = "MatrixRNTemplate.app"
+            BlueprintName = "MatrixRNTemplate"
+            ReferencedContainer = "container:MatrixRNTemplate.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>

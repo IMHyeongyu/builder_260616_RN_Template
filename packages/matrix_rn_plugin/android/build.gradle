@@ -1,0 +1,51 @@
+buildscript {
+    ext.safeExtGet = {prop, fallback ->
+        rootProject.ext.has(prop) ? rootProject.ext.get(prop) : fallback
+    }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+apply plugin: 'com.facebook.react'
+
+android {
+    namespace "matrix.rn.plugin"
+    compileSdk safeExtGet('compileSdkVersion', 36)
+
+    defaultConfig {
+        minSdk safeExtGet('minSdkVersion', 24)
+        targetSdk safeExtGet('targetSdkVersion', 36)
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+            java.srcDirs = ['src/main/kotlin']
+        }
+    }
+}
+
+// CLI 의 `matrix plugin apply` 가 활성 plugin AAR 을 본 모듈의 `android/libs/` 에 직접
+// cp 한다. always-linked (Core / DebugTools) 는 refresh-libs.sh 가 git track 으로 관리하고,
+// plugin opt-in 과 의존 AAR 은 CLI 가 catalog 정본에서 `plugins/<id>/`·`shared/` 로 cp.
+
+dependencies {
+    implementation "com.facebook.react:react-android:+"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:${safeExtGet('kotlinVersion', '2.0.21')}"
+
+    // Matrix Native Core — 모노레포 환경에서는 project dependency, 그 외에는 libs/ 안
+    // `matrix-mobile-core-*.aar` (refresh-libs 관리) 가 fileTree 로 흡수된다.
+
+    // base/ always-linked AAR + plugins/<id>/ opt-in AAR + shared/ 의존 AAR 를
+    // 모두 자기 libs/ 하위에서 재귀 흡수한다.
+    compileOnly fileTree(dir: 'libs', include: ['**/*.aar'])
+}
