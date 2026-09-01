@@ -1,4 +1,0 @@
-framework module MatrixMobileDigitalInk {
-  header "MatrixMobileDigitalInk-Swift.h"
-  requires objc
-}

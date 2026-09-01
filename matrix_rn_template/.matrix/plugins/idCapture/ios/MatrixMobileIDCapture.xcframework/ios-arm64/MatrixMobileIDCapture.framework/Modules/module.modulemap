@@ -1,4 +1,0 @@
-framework module MatrixMobileIDCapture {
-  header "MatrixMobileIDCapture-Swift.h"
-  requires objc
-}

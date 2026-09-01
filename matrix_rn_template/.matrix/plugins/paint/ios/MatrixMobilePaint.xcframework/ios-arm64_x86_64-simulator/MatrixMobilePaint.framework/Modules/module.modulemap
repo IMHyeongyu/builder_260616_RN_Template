@@ -1,4 +1,0 @@
-framework module MatrixMobilePaint {
-  header "MatrixMobilePaint-Swift.h"
-  requires objc
-}

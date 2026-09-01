@@ -1,4 +1,0 @@
-framework module MatrixMobileScanner {
-  header "MatrixMobileScanner-Swift.h"
-  requires objc
-}

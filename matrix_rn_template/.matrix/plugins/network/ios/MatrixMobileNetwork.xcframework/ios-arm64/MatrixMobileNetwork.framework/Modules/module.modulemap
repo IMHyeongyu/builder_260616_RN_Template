@@ -1,4 +1,0 @@
-framework module MatrixMobileNetwork {
-  header "MatrixMobileNetwork-Swift.h"
-  requires objc
-}

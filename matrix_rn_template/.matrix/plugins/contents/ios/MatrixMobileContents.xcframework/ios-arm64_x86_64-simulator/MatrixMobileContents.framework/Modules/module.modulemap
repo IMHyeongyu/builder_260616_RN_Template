@@ -1,4 +1,0 @@
-framework module MatrixMobileContents {
-  header "MatrixMobileContents-Swift.h"
-  requires objc
-}

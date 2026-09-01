@@ -1,4 +1,0 @@
-framework module MatrixMobileScreenProtector {
-  header "MatrixMobileScreenProtector-Swift.h"
-  requires objc
-}

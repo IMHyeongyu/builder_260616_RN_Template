@@ -1,4 +1,0 @@
-framework module MatrixMobileAudioRecorder {
-  header "MatrixMobileAudioRecorder-Swift.h"
-  requires objc
-}

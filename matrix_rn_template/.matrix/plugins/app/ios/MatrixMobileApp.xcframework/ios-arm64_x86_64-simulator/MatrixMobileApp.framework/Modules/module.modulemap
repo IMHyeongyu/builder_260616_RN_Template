@@ -1,4 +1,0 @@
-framework module MatrixMobileApp {
-  header "MatrixMobileApp-Swift.h"
-  requires objc
-}
